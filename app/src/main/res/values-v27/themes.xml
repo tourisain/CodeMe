@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.CodeMe" parent="Theme.CodeMe.Base">
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
